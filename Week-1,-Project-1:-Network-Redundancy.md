@@ -6,7 +6,4 @@
 * [[web01]]
 
 ## Project 1 Reflection(s)
-* A
-* B 
-* C 
-* D 
+* [[Project 1 Reflection]]
