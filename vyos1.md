@@ -25,6 +25,7 @@ set nat source rule 10 description 'NAT from LAN to WAN'
 set nat source rule 10 outbound-interface 'eth0'
 set nat source rule 10 source address '10.0.5.0/24'
 set nat source rule 10 translation address 'masquerade'
+```
 * Set static route to get to gateway
 ```
 set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
@@ -36,7 +37,7 @@ set service dns forwarding allow-from '10.0.17.0/24'
 set service dns forwarding listen-address '10.0.17.2'
 set service dns forwarding listen-address '10.0.5.1'
 set service dns forwarding listen-address '10.0.17.104'
-
+```
 ### Creating VRRP groups for redundancy
 * LAN
 ```
