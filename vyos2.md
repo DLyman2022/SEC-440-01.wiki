@@ -1,4 +1,4 @@
-# Vyos1
+# Vyos2
 ## Networking
 * eth0 (WAN) is 10.0.17.74/24
 * eth1 (LAN) is 10.0.5.3/24
