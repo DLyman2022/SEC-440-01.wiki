@@ -1,8 +1,8 @@
 # Vyos1
 ## Networking
-* eth0 (WAN) is 
-* eth1 (LAN) is 
-* eth2 (OPT) is 
+* eth0 (WAN) is 10.0.17.14/24
+* eth1 (LAN) is 10.0.5.2/24
+* eth2 (OPT) is 10.0.6.1/24
 ## Initial Configuration
 * Make sure to set interface addresses and descriptions 
 ```
