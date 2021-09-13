@@ -24,6 +24,7 @@ set nat source rule 10 description 'NAT from LAN to WAN'
 set nat source rule 10 outbound-interface 'eth0'
 set nat source rule 10 source address '10.0.5.0/24'
 set nat source rule 10 translation address 'masquerade'
+```
 * Set static route to get to gateway
 ```
 set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
@@ -37,13 +38,13 @@ set service dns forwarding listen-address '10.0.5.3'
 set service dns forwarding listen-address '10.0.17.2'
 set service dns forwarding listen-address '10.0.5.1'
 set service dns forwarding listen-address '10.0.17.104'
-
+```
 ### Creating VRRP groups for redundancy
 * LAN
 ```
 set high-availability vrrp group langroup4 interface 'eth1'
 set high-availability vrrp group langroup4 preempt-delay '20'
-set high-availability vrrp group langroup4 priority '200'
+set high-availability vrrp group langroup4 priority '100'
 set high-availability vrrp group langroup4 virtual-address '10.0.5.1/24'
 set high-availability vrrp group langroup4 vrid '10'
 ```
@@ -51,7 +52,7 @@ set high-availability vrrp group langroup4 vrid '10'
 ```
 set high-availability vrrp group wangroup4 interface 'eth0'
 set high-availability vrrp group wangroup4 preempt-delay '20'
-set high-availability vrrp group wangroup4 priority '200'
+set high-availability vrrp group wangroup4 priority '100'
 set high-availability vrrp group wangroup4 virtual-address '10.0.17.104/24'
 set high-availability vrrp group wangroup4 vrid '154'
 ```
