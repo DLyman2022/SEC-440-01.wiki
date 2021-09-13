@@ -1,6 +1,15 @@
 # Web01
 ## Networking
 * The ENS192 (ens192) is 10.0.5.100, with a gateway/DNS of 10.0.5.1
+
+## Firewall rules (firewall-cmd)
+NOTE: run with privileges or sudo, otherwise you won't be able to configure it. 
+```
+firewall-cmd --add-port=22/tcp --permanent
+firewall-cmd --add-port=80/tcp --permanent 
+firewall-cmd --reload
+firewall-cmd --list-all (to make sure the changes have been applied)
+```
 ### Installing the Google PAM (Authenticator for MFA) 
 ```
 sudo yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
