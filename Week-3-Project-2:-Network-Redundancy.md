@@ -20,4 +20,3 @@
 ### September 17-18th, 2021
 1. (Correcting/Finishing) Setting up HAproxy (service) in ha1 and ha2
 2. (Correcting/Finishing) Setting up keepalived (service) in ha1 and ha2.
-3.
