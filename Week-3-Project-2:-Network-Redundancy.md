@@ -91,3 +91,6 @@ vrrp_instance ha_vrrp {
 ## Setting up NAT (Changing VyOS1/2)
 * Keepalived helps us have a 'shared' or 'floating' IP, that way we have a single IP for our web servers.
 * For initial rule (nat destination rule 10), change your 10.0.5.100 to 10.0.6.10 (or whatever your 10.0.6.x is)
+```
+set nat destination rule 10 translation address 10.0.6.10
+```
