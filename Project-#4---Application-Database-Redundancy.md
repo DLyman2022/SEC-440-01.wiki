@@ -8,5 +8,6 @@
 * Reference for future setup [https://ubuntu.com/tutorials/install-and-configure-wordpress#2-install-dependencies](https://ubuntu.com/tutorials/install-and-configure-wordpress#2-install-dependencies)
 
 ***
-[[Availability and Redundancy Security Reflection]]
-[[Installing Wordpress]]
+> [[Availability and Redundancy Security Reflection]]
+
+> [[Installing Wordpress]]
