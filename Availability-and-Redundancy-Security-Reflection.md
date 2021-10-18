@@ -15,4 +15,4 @@
 
 3a) Problem 3: MySQL replication is not secure/encrypted. To an extent, any information that is posted to the web application is able to be seen by anyone (malicious) who might be looking through the traffic based on what users would be posting to Wordpress. There are plenty of things that could be snooped by a malicious actor, therefore it is increasingly important that there is some level of mitigation. 
 
-3b) Solution 3: To fix this/mitigate this, it would be increasingly wise to research methods to encrypt the traffic between the MySQL instances to limit damage to our systems. Additionally, we can implement the changes once the solution is known-- it will be required to enable whatever encryption we are using if we are to mitigate this threat without risking your redundancy 
+3b) Solution 3: To fix this/mitigate this, it would be increasingly wise to research methods to encrypt the traffic between the MySQL instances to limit damage to our systems. Additionally, we can implement the changes once the solution is known-- it will be required to enable whatever encryption we are using if we are to mitigate this threat without risking our redundancy.  
