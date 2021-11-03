@@ -21,6 +21,8 @@ cd /etc/wireguard (where you will put the keypairs/deal with wg0.conf)
 umask 077; wg genkey | tee privatekey | wg pubkey > publickey
 ```
 ## Configurations
+
+
 ### AWS
 * From this point forward, any configurations for AWS will be here.
 ```
@@ -36,7 +38,19 @@ ip link set wg0 up
 ```
 wg set wg0 peer (Ubuntu-lans public key) allowed-ips 10.0.101.2/32 endpoint 10.0.5.6:51900
 ```
+* Afterwards, run the following:
+```
+wg showconf wg0 | tee /etc/wireguard/wg0.conf
+```
+* However, since it doesn't save addresses-- you'll have to add your IP and PostUp/PostDown rules... for AWS this would look like: 
+```
+Address = [AWS IP]
+
+PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j ACCEPT; iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE
+PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j ACCEPT; iptables -t nat -D POSTROUTING -o eth0 -j MASQUERADE
+```
 ***
+
 
 ### XUbuntu-lan
 * From this point forward, any configurations for XUbuntu-lan will be here (for this lab).
@@ -52,4 +66,15 @@ ip link set wg0 up
 2) Paste the key into the following command: 
 ```
 wg set wg0 peer (AWS public key) allowed-ips 10.0.101.1/32 endpoint [User specific Amazon hostname]:51900
+```
+* Afterwards, run the following:
+```
+wg showconf wg0 | tee /etc/wireguard/wg0.conf
+```
+* However, since it doesn't save addresses-- you'll have to add your IP and PostUp/PostDown rules... for AWS this would look like: 
+```
+Address = [Assigned IP]
+
+PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j ACCEPT; iptables -t nat -A POSTROUTING -o ens160 -j MASQUERADE
+PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j ACCEPT; iptables -t nat -D POSTROUTING -o ens160 -j MASQUERADE
 ```
