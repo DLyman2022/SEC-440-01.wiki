@@ -97,5 +97,5 @@ wg-quick up wg0
 ***
 ### Final Config
 * These are what the final configs should look like:
-* [[]]
-* [[]]
+* [[[Ubuntu Lan wg0 Config](https://github.com/DLyman2022/SEC-440-01/blob/main/wg0-config-ubu-lan)]]
+* [[[AWS wg0 Config](https://github.com/DLyman2022/SEC-440-01/blob/main/wg0-config-aws)]]
