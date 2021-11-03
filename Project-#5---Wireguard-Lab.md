@@ -49,6 +49,14 @@ Address = [AWS IP]
 PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j ACCEPT; iptables -t nat -A POSTROUTING -o eth0 -j MASQUERADE
 PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j ACCEPT; iptables -t nat -D POSTROUTING -o eth0 -j MASQUERADE
 ```
+* Run the next few commands in order-- it may say to only do it on the LAN, but I did all of these commands between the LAN and AWS interface:
+```
+sysctl -w net.ipv4.ip_forward=1
+sysctl -p
+
+wg-quick down wg0
+wg-quick up wg0
+```
 ***
 
 
@@ -78,3 +86,13 @@ Address = [Assigned IP]
 PostUp = iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j ACCEPT; iptables -t nat -A POSTROUTING -o ens160 -j MASQUERADE
 PostDown = iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j ACCEPT; iptables -t nat -D POSTROUTING -o ens160 -j MASQUERADE
 ```
+* Run the next few commands in order-- it may say to only do it on the LAN, but I did all of these commands between the LAN and AWS interface:
+```
+sysctl -w net.ipv4.ip_forward=1
+sysctl -p
+
+wg-quick down wg0
+wg-quick up wg0
+```
+***
+###
