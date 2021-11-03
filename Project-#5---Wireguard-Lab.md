@@ -6,7 +6,7 @@
 * Before reviewing/launching, you should also have the option to add some custom rules to the security group that allows access for 80/TCP and 51900/UDP
 * Towards the end, while on your ubuntu-lan box or otherwise, create your custom key pair and send it over to xUbuntu-lan.
 * Once done, chmod 400 the place where you have the file, so if it's **Desktop/aws1-sec440.pem**, chmod that file. 
-  - Follow this up with **ssh -i <where the .pem file is> ubuntu@<amazon ipv4 DNS hostname>** (For example, it should start with ec2)
+  - Follow this up with **ssh -i <where the .pem file is> ubuntu@amazon ipv4 DNS hostname** (For example, it should start with ec2-)
 ### Installing Wireguard 
 * To install wireguard for both ubuntu-peer and xubuntu-lan, run the following:
 ```
@@ -95,4 +95,7 @@ wg-quick down wg0
 wg-quick up wg0
 ```
 ***
-###
+### Final Config
+* These are what the final configs should look like:
+* [[]]
+* [[]]
