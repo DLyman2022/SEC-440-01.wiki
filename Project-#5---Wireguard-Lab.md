@@ -99,3 +99,7 @@ wg-quick up wg0
 * These are what the final configs should look like:
 * [Ubuntu Lan wg0 Config](https://github.com/DLyman2022/SEC-440-01/blob/main/wg0-config-ubu-lan)
 * [AWS wg0 Config](https://github.com/DLyman2022/SEC-440-01/blob/main/wg0-config-aws)
+
+### Reflections
+* First and foremost, this lab was great when things _worked_. One of my primary issues here is that certain things were enabling when I never enabled them (UFW for example)-- UFW enabled and once I had disabled it on LAN and AWS, I was able to ssh from AWS --> LAN (Using 10.0.101.2). It was very frustrating, but it did get rectified in the end-- without this first part working, I would have never gotten the rest of the lab completed. Without #1, I couldn't complete #2 because it wouldn't be able to establish the http.server/curl it if it couldn't get to it. 
+* Secondly, the final part _really_ was rooting against me on the OPT network-- I had to transfer this over to the LAN. Initially, this didn't work, but by setting both AWS and LAN with that IPv4 Forward command, things began to work after making me slowly lose my sanity! 
