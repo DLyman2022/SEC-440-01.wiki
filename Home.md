@@ -6,3 +6,4 @@ Welcome to the SEC-440-01 wiki!
 * [[Project #4 - Application/Database Redundancy]]
 * [[Project #5 - Wireguard Lab]]
 * [[Project Intermission '#6' - VM Cleanup]]
+* [[Project #6.2 - Federated Identity Lab]]
