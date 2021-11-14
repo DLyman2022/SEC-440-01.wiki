@@ -5,3 +5,4 @@ Welcome to the SEC-440-01 wiki!
 * [[Project #3 - Ransomware/Ransomware Mitigation Group Project]]
 * [[Project #4 - Application/Database Redundancy]]
 * [[Project #5 - Wireguard Lab]]
+* [[Project Intermission '#6' - VM Cleanup]]
