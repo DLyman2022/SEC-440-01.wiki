@@ -32,4 +32,5 @@ Flask-Login==0.4.1
 ```
 Install this with ```pip3 install -r requirements.txt``` and then run the app with ```python3 app.py```
 ### Reflection 
+* There weren't too many issues on my end, only ran into a few issues booting things up (more blame towards exhaustion than anything). There were only a few lingering issues-- mainly when the _all_ dependencies didn't install (oftentimes requests_oauthlib or flask-- I had to manually install those)-- but changing my oauth url to be the AWS instance (by creating a new instance for oauth and calling it prod/production) proved to work well. Otherwise, everything worked the way it was supposed to after a bit of time putting everything together. 
 
