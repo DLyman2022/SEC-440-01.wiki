@@ -1,0 +1,14 @@
+### Creating OAuth App on Github
+* This process is relatively straightforward-- 
+   1) Go to Github, and go to Settings ==> Developer Settings ==> Oauth apps
+   2) Click on "New OAuth App", in which you really only need to give it a name-- the logo is optional. 
+   3) To access the application initially, you will want https://127.0.0.1:5000 and https://127.0.0.1:5000/callback (homepage URL and Authorization callback URL respectively).
+* Once created, you will be given a client ID (public) and client secret (Essentially a private key-- treat it like that and save it somewhere. You only  get access to this (at least to view  the whole key) _once_). 
+### Creating the python application
+* Use [this](https://github.com/DLyman2022/SEC-440-01/blob/main/oauth-lab/source/app.py) as an example, and create a creds.json file to hold the client ID (public), that client secret you created, and the authorization base url/token url. 
+### Installing dependencies/creating python virtual environment for the app
+```sudo apt update``` (Less of a chance to have broken packages)
+```sudo apt install -y build-essential python3-pip libffi-dev python3-dev python3-setuptools libssl-dev```
+```sudo apt install python3.8-venv```
+```mkdir 
+
