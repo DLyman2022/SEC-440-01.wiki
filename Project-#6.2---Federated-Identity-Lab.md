@@ -8,7 +8,28 @@
 * Use [this](https://github.com/DLyman2022/SEC-440-01/blob/main/oauth-lab/source/app.py) as an example, and create a creds.json file to hold the client ID (public), that client secret you created, and the authorization base url/token url. 
 ### Installing dependencies/creating python virtual environment for the app
 ```sudo apt update``` (Less of a chance to have broken packages)
+
 ```sudo apt install -y build-essential python3-pip libffi-dev python3-dev python3-setuptools libssl-dev```
+
 ```sudo apt install python3.8-venv```
-```mkdir 
+
+```mkdir oauth-lab``` and then cd to that directory
+
+```python3 -m venv venv```
+
+```source venv/bin/activate```
+
+```pip3 install wheel```
+
+### Creating requirements.txt 
+```
+requests==2.21.0
+Flask==1.0.2
+oauthlib==3.0.1
+requests_oauthlib
+pyOpenSSL==19.0.0
+Flask-Login==0.4.1
+```
+Install this with ```pip3 install -r requirements.txt``` and then run the app with ```python3 app.py```
+### Reflection 
 
