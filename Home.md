@@ -7,3 +7,4 @@ Welcome to the SEC-440-01 wiki!
 * [[Project #5 - Wireguard Lab]]
 * [[Project Intermission '#6' - VM Cleanup]]
 * [[Project #6.2 - Federated Identity Lab]]
+* [[Project #7 - Windows Admin Center]]
