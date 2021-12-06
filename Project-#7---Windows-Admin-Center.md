@@ -23,6 +23,6 @@ msiexec /i WAC.msi
 ## Enabling RDP 
 * On wks01, assuming you have no access to the box remotely, go to Control Panel ==> Systems and Security ==> System ==> Remote ==> Remote Desktop, and then "Allow remote connections to this computer"
 ### Current Issue for final step
-* As of 12/5/21 ==> Despite resolving the flag(s) that denied access to wks01 connection initially, 
+* As of 12/5/21 ==> Despite resolving the flag(s) that denied access to wks01 connection initially, an odd error in which my domain admin credentials for wks01 _only_ made it difficult to complete the lab. The same credentials worked for other systems, but not wks01. 
 ### WAC Implications
 * I find that WAC feels much more convenient than the remote administration I have used before, Server Core tends to require a number of windows to reach one snippet of information. Consolidation is key, as being able to go between boxes either through the Powershell tab or just by clicking a box to manage... that feels so much easier. The administration is made easier this way, however that doesn't mean that things are secure-- imagine caching your domain admin password. If we assume a user has access to them, they can allow the system to use the credentials to log in to each of the boxes without much trouble. Unfortunately, convenience does not mean security is top-notch-- being secure takes more than convenience to pull off.
